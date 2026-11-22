@@ -27,7 +27,7 @@ developer, HTML">
         <img src="images/profile.jpg" alt="Portrait of AWACH AWACH " title="AWACH AWACH" width="200" height="200">
         <p>This is my Portfolio website.</p>
 
-        <p>Software Engineering student and aspiring web developer.</p>
+        <p class="tagline">Software Engineering student and aspiring web developer.</p>
         <nav>
             <a href="#about">About</a> |
             <a href="#skills">Skills</a> |
@@ -36,7 +36,7 @@ developer, HTML">
             <a href="#contact">Contact</a> |
             <a href="projects.html">All Projects</a>
         </nav>
-        <button type="button" onclick="document.getElementById('hireDialog').showModal()">
+        <button type="button" class="btn" onclick="document.getElementById('hireDialog').showModal()">
             Hire me
         </button>
 
@@ -168,26 +168,26 @@ developer, HTML">
 
                 <section id="projects">
                     <h2>Projects</h2>
-                    <article>
+                    <article class="card">
                         <h3>Simple Calculator</h3>
                         <img src="images/project-calculator.png" alt="Screenshot of the calculator showing 12
                 + 30 = 42" width="400" height="250">
                         <p>A calculator that adds, subtracts, multiplies and divides.</p>
                     </article>
-                    <article>
+                    <article class="card">
                         <h3>Library Management System</h3>
                         <img src="images/project-library.png" alt="Screenshot of the Library Management System"
                             width="400" height="250">
                         <p>A console program for borrowing and returning books.</p>
                     </article>
-                    <article>
+                    <article class="card">
                         <h3>Banking System</h3>
                         <img src="images/project-banking.png"
                             alt="Console Banking System built with Java, showing a banking menu with balance checking, deposits, withdrawals, and a successful transaction"
                             title="Java Console Banking System" width="600" height="400">
                         <p>A system that creates, deposits, withraws, transacts, and loans.</p>
                     </article>
-                    <article>
+                    <article class="card">
                         <h3>My First Program</h3>
                         <p>The first thing I wrote in Python was <code>print("Hello, World!")</code>.
                             Later I wrote this loop:</p>
@@ -195,7 +195,7 @@ developer, HTML">
                 print("Hello", i)
              </code></pre>
                     </article>
-                    <article>
+                    <article class="card">
                         <h3>My First Java Program</h3>
                         <p>
                             The first thing I wrote in Java was
@@ -391,9 +391,9 @@ developer, HTML">
 
 
                         </fieldset>
-                        <button type="submit">Send Message</button>
+                        <button type="submit" class="btn">Send Message</button>
 
-                        <button type="reset">Clear</button>
+                        <button type="reset" class="btn btn-secondary">Clear</button>
                     </form>
                 </section>
 
