@@ -106,7 +106,9 @@ developer, HTML">
 
                 <section id="skills">
                     <h2>Skills</h2>
-                    <ul>
+        <div class="skills-grid">
+            <div>
+                <ul>
                         <li>Programming Languages
                             <ul type="square">
                                 <li>Python</li>
@@ -128,24 +130,10 @@ developer, HTML">
                             </ul>
                         </li>
                     </ul>
-                    <h3>My Learning Roadmap</h3>
-                    <ol type="1">
-                        <li><abbr title="HyperText Markup Language">HTML</abbr structure and content</li>
-                        <li>CSS layout and design</li>
-                        <li>JavaScript and the DOM</li>
-                        <li>PHP and databases</li>
-                        <li>Deploy my portfolio online</li>
-                    </ol>
-                    <h3>Tools I Use</h3>
-                    <dl>
-                        <dt>VS Code</dt>
-                        <dd>The code editor I use for every lab.</dd>
-                        <dt>Chrome DevTools</dt>
-                        <dd>Inspects the HTML of any page and helps me find mistakes.</dd>
-                        <dt>Git and GitHub</dt>
-                        <dd>Saves versions of my code and shares my projects online.</dd>
-                    </dl>
-                    <h3>Skill Levels</h3>
+                    
+            </div>
+            <div>
+                <h3>Skill Levels</h3>
                     <p class="skill-row">
                         <label for="lvl-html"><abbr title="HyperText Markup Language">HTML</abbr></label>
                         <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
@@ -168,10 +156,36 @@ developer, HTML">
                     <canvas id="skillChart" width="300" height="150">
                         A chart showing my programming skills.
                     </canvas>
-                </section>
+               
 
+            </div>
+                    <div>
+                        <h3>My Learning Roadmap</h3>
+                    <ol type="1">
+                        <li><abbr title="HyperText Markup Language">HTML</abbr structure and content</li>
+                        <li>CSS layout and design</li>
+                        <li>JavaScript and the DOM</li>
+                        <li>PHP and databases</li>
+                        <li>Deploy my portfolio online</li>
+                    </ol>
+                    </div>
+                    <div>
+                        <h3>Tools I Use</h3>
+                    <dl>
+                        <dt>VS Code</dt>
+                        <dd>The code editor I use for every lab.</dd>
+                        <dt>Chrome DevTools</dt>
+                        <dd>Inspects the HTML of any page and helps me find mistakes.</dd>
+                        <dt>Git and GitHub</dt>
+                        <dd>Saves versions of my code and shares my projects online.</dd>
+                    </dl>
+                    </div>
+            </div>    
+              </section>  
+                 
                 <section id="projects">
                     <h2>Projects</h2>
+             <div class="project-grid">
                     <article class="card">
                         <h3>Simple Calculator</h3>
                         <img src="images/project-calculator.png" alt="Screenshot of the calculator showing 12
@@ -220,7 +234,9 @@ developer, HTML">
             </code></pre>
 
                     </article>
-                    <p><a href="projects.html">See all my projects →</a></p>
+                   
+                </div>
+                 <p><a href="projects.html">See all my projects →</a></p>
                 </section>
 
                 <section id="education">
