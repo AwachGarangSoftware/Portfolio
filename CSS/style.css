@@ -132,10 +132,14 @@ h1 {
     border-left: 4px solid var(--accent);
     position: relative;
     border-radius: var(--radius);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.card:hover {
-    background-color: #eef2f7;
+@media (hover: hover) {
+    .card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    }
 }
 
 #contact {
@@ -550,7 +554,9 @@ header img {
 .hero-text .tagline {
     text-align: left;
 }
-
+.hero-text {
+    animation: fadeUp 0.8s ease-out 0.2s both;
+}
 .hero-text h1 {
     margin: 0 0 0.5rem;
 }
@@ -688,3 +694,89 @@ textarea {
         min-height: 44px;
     }
 }
+/* ---------- Lab 27: Transitions and animations ---------- */
+
+.btn,
+nav a {
+    transition: background-color 0.3s ease;
+}
+
+.card img {
+    transition: opacity 0.3s ease;
+}
+/* ---------- Lab 27: Animations ---------- */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+#logo {
+    animation: spin 1s ease-out;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.badge {
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+/* Lab 27: Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+/*
+Lab 27 Your Turn 
+The constant movement can distract visitors, so it is not enabled.
+
+@keyframes bounce {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+a.back-to-top {
+    animation: bounce 1s infinite alternate;
+}
+*/
