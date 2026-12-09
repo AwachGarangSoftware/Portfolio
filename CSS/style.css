@@ -1,3 +1,11 @@
+:root {
+    --primary: #174A7E;
+    --dark: #172B3A;
+    --accent: #F4A62A;
+    --light: #F5F7FA;
+    --white: #FFFFFF;
+    --radius: 0.5rem;
+}
 /* ==========================================
 Portfolio stylesheet — AWACH AWACH
 ========================================== */
@@ -12,17 +20,6 @@ Accent:   #F4A62A
 Light:    #F5F7FA
 White:    #FFFFFF
 */
-
-/* ---------- Lab 25: CSS Variables ---------- */
-
-:root {
-    --primary: #174A7E;
-    --dark: #172B3A;
-    --accent: #F4A62A;
-    --light: #F5F7FA;
-    --white: #FFFFFF;
-    --radius: 0.5rem;
-}
 
 /* ---------- Reset ---------- */
 
@@ -758,25 +755,3 @@ nav a {
     }
 }
 
-/*
-Lab 27 Your Turn 
-The constant movement can distract visitors, so it is not enabled.
-
-@keyframes bounce {
-    0% {
-        transform: translateY(0);
-    }
-
-    50% {
-        transform: translateY(-8px);
-    }
-
-    100% {
-        transform: translateY(0);
-    }
-}
-
-a.back-to-top {
-    animation: bounce 1s infinite alternate;
-}
-*/
